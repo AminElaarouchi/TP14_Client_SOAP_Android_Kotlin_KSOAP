@@ -15,3 +15,17 @@ Ouvrir ce dossier dans Android Studio, laisser Gradle synchroniser, puis lancer 
 ```
 
 Le bouton « Modifier » utilise l'opération `updateCompte` ajoutée au TP13 : l'énoncé du TP14 prévoit une action Modifier sans fournir cette opération côté serveur. L'accès HTTP en clair est limité à `10.0.2.2` pour cette démonstration locale.
+
+## Résultat vérifié
+
+Commande exécutée le 3 novembre 2026 :
+
+```powershell
+.\gradlew.bat :app:assembleDebug --console=plain
+```
+
+APK debug compilé avec le SDK Android local. L’application n’a pas été lancée dans un émulateur.
+
+![Résultat de la vérification dans le terminal](docs/verification-terminal.png)
+
+L’image est une transcription visuelle de la sortie réelle de vérification ; la capture native de la fenêtre du terminal n’était pas disponible dans cet environnement.
